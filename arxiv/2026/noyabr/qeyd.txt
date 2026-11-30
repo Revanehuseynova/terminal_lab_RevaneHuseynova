@@ -1,0 +1,2 @@
+bu menim ilk Linux tapsirigimdi. burda mkdir ile folder yaratmagi.rm ile folder silmeyii oyrenmisek
+touch ile file yaradiriq.
